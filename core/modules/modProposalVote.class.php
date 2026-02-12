@@ -155,7 +155,9 @@ class modProposalVote extends DolibarrModules
 		include_once DOL_DOCUMENT_ROOT.'/core/class/extrafields.class.php';
 		$extrafields = new ExtraFields($this->db);
 
-		return $this->_init($this->_sql, $options);
+		// No additional SQL needed, use empty array
+		$sql = array();
+		return $this->_init($sql, $options);
 	}
 
 	/**
