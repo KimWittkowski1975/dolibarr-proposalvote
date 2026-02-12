@@ -1,0 +1,58 @@
+# Copyright (C) 2025 Kim Wittkowski
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+
+CHARSET=UTF-8
+
+# Module
+Module8100000Name=ProposalVote
+Module8100000Desc=Abstimmungsfunktion für Angebote - Benutzer können Angebote genehmigen oder ablehnen
+
+# Permissions
+Permission8100001=Proposal-Abstimmungen lesen
+Permission8100002=Über Proposals abstimmen (genehmigen/ablehnen)
+Permission8100003=Alle Abstimmungen zu Proposals sehen
+
+# Tab
+Vote=Abstimmung
+
+# Vote Page
+VoteOnProposal=Über dieses Angebot abstimmen
+YourVote=Ihre Abstimmung
+VoteStatus=Status
+VoteComment=Kommentar (optional)
+VoteDate=Datum
+VoteApprove=Genehmigen
+VoteReject=Ablehnen
+SaveVote=Abstimmung speichern
+ChangeVote=Abstimmung ändern
+VoteSuccessfullySaved=Ihre Abstimmung wurde erfolgreich gespeichert
+VoteSuccessfullyUpdated=Ihre Abstimmung wurde erfolgreich aktualisiert
+ErrorSavingVote=Fehler beim Speichern der Abstimmung
+AlreadyVoted=Sie haben bereits abgestimmt
+
+# Vote Statistics
+VoteStatistics=Abstimmungs-Statistik
+TotalVotes=Gesamte Abstimmungen
+Approved=Genehmigt
+Rejected=Abgelehnt
+NoVotesYet=Noch keine Abstimmungen vorhanden
+
+# Vote List (for proposal owners)
+AllVotes=Alle Abstimmungen
+VotedBy=Abgestimmt von
+User=Benutzer
+VotedOn=Abgestimmt am
+
+# Status Labels
+StatusApproved=Genehmigt
+StatusRejected=Abgelehnt
+
+# Errors
+ErrorProposalNotFound=Angebot nicht gefunden
+ErrorNoPermissionToVote=Sie haben keine Berechtigung über dieses Angebot abzustimmen
+ErrorNoPermissionToViewVotes=Sie haben keine Berechtigung die Abstimmungen einzusehen
+ErrorUserAlreadyVoted=Benutzer hat bereits abgestimmt

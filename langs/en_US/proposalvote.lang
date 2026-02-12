@@ -1,0 +1,58 @@
+# Copyright (C) 2025 Kim Wittkowski
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+
+CHARSET=UTF-8
+
+# Module
+Module8100000Name=ProposalVote
+Module8100000Desc=Voting functionality for proposals - Users can approve or reject proposals
+
+# Permissions
+Permission8100001=Read proposal votes
+Permission8100002=Vote on proposals (approve/reject)
+Permission8100003=View all votes on proposals
+
+# Tab
+Vote=Vote
+
+# Vote Page
+VoteOnProposal=Vote on this proposal
+YourVote=Your Vote
+VoteStatus=Status
+VoteComment=Comment (optional)
+VoteDate=Date
+VoteApprove=Approve
+VoteReject=Reject
+SaveVote=Save Vote
+ChangeVote=Change Vote
+VoteSuccessfullySaved=Your vote has been successfully saved
+VoteSuccessfullyUpdated=Your vote has been successfully updated
+ErrorSavingVote=Error saving vote
+AlreadyVoted=You have already voted
+
+# Vote Statistics
+VoteStatistics=Vote Statistics
+TotalVotes=Total Votes
+Approved=Approved
+Rejected=Rejected
+NoVotesYet=No votes yet
+
+# Vote List (for proposal owners)
+AllVotes=All Votes
+VotedBy=Voted by
+User=User
+VotedOn=Voted on
+
+# Status Labels
+StatusApproved=Approved
+StatusRejected=Rejected
+
+# Errors
+ErrorProposalNotFound=Proposal not found
+ErrorNoPermissionToVote=You do not have permission to vote on this proposal
+ErrorNoPermissionToViewVotes=You do not have permission to view votes
+ErrorUserAlreadyVoted=User has already voted
