@@ -220,18 +220,18 @@ if ($stats && $stats['total_votes'] > 0) {
 	// Progress bar
 	print '<div style="width: 100%; height: 30px; background-color: #f0f0f0; border-radius: 4px; overflow: hidden; display: flex; border: 1px solid #ddd;">';
 	
-	// Approved segment
+	// Approved segment (Signed color - turquoise/cyan)
 	if ($approved_percent > 0) {
-		print '<div style="width: '.$approved_percent.'%; background: linear-gradient(to bottom, #5cb85c 0%, #449d44 100%); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 12px; transition: all 0.3s;" title="'.$langs->trans("Approved").': '.$stats['approved'].' ('.$approved_percent.'%)">';
+		print '<div style="width: '.$approved_percent.'%; background: linear-gradient(to bottom, #17a2b8 0%, #138496 100%); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 12px; transition: all 0.3s;" title="'.$langs->trans("Approved").': '.$stats['approved'].' ('.$approved_percent.'%)">';
 		if ($approved_percent >= 15) {
 			print $approved_percent.'%';
 		}
 		print '</div>';
 	}
 	
-	// Rejected segment
+	// Rejected segment (Open color - orange)
 	if ($rejected_percent > 0) {
-		print '<div style="width: '.$rejected_percent.'%; background: linear-gradient(to bottom, #d9534f 0%, #c9302c 100%); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 12px; transition: all 0.3s;" title="'.$langs->trans("Rejected").': '.$stats['rejected'].' ('.$rejected_percent.'%)">';
+		print '<div style="width: '.$rejected_percent.'%; background: linear-gradient(to bottom, #f0ad4e 0%, #ec971f 100%); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 12px; transition: all 0.3s;" title="'.$langs->trans("Rejected").': '.$stats['rejected'].' ('.$rejected_percent.'%)">';
 		if ($rejected_percent >= 15) {
 			print $rejected_percent.'%';
 		}
