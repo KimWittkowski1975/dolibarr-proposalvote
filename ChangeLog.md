@@ -4,6 +4,19 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [1.0.1] - 2026-02-12
+
+### 🐛 Bug Fixes:
+- **Critical Fix:** Added missing `$this->const_name` property to module descriptor
+  - Required for proper module activation (MAIN_MODULE_PROPOSALVOTE constant creation)
+  - Without this, module appeared activated but toggle stayed gray
+  - Now uses: `$this->const_name = 'MAIN_MODULE_'.strtoupper($this->name);`
+- **Fix:** Corrected module dependency from 'modPropal' to 'modPropale' (proper class name)
+- **Fix:** Fixed undefined `$this->_sql` in init() method (now uses local `$sql` array)
+- **Fix:** Removed syntax errors in admin/setup.php (arrow characters replaced with dashes)
+
+---
+
 ## [1.0.0] - 2026-02-12
 
 ### 🎉 Initial Release
