@@ -183,6 +183,10 @@ print '<div class="underbanner clearboth"></div>';
 // Vote Statistics (always visible if votes exist)
 $stats = $vote->getVoteStatistics($id);
 if ($stats && $stats['total_votes'] > 0) {
+	// Calculate percentages
+	$approved_percent = round(($stats['approved'] / $stats['total_votes']) * 100, 1);
+	$rejected_percent = round(($stats['rejected'] / $stats['total_votes']) * 100, 1);
+	
 	print '<div class="div-table-responsive-no-min">';
 	print '<table class="noborder centpercent">';
 	print '<tr class="liste_titre">';
@@ -190,18 +194,54 @@ if ($stats && $stats['total_votes'] > 0) {
 	print '</tr>';
 	
 	print '<tr class="oddeven">';
-	print '<td width="50%">'.$langs->trans("TotalVotes").'</td>';
+	print '<td width="30%">'.$langs->trans("TotalVotes").'</td>';
 	print '<td><strong>'.$stats['total_votes'].'</strong></td>';
 	print '</tr>';
 	
+	// Bar chart row
 	print '<tr class="oddeven">';
-	print '<td>'.img_picto('', 'tick', 'class="pictofixedwidth"').' '.$langs->trans("Approved").'</td>';
-	print '<td>'.dolGetBadge($stats['approved'], '', 'status4', 'dot').'</td>';
-	print '</tr>';
+	print '<td colspan="2">';
 	
-	print '<tr class="oddeven">';
-	print '<td>'.img_picto('', 'cross', 'class="pictofixedwidth"').' '.$langs->trans("Rejected").'</td>';
-	print '<td>'.dolGetBadge($stats['rejected'], '', 'status8', 'dot').'</td>';
+	// Bar chart container
+	print '<div style="margin: 10px 0;">';
+	
+	// Legend
+	print '<div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 13px;">';
+	print '<div>';
+	print img_picto('', 'tick', 'class="pictofixedwidth"').' ';
+	print '<strong>'.$langs->trans("Approved").':</strong> '.$stats['approved'].' ('.$approved_percent.'%)';
+	print '</div>';
+	print '<div>';
+	print img_picto('', 'cross', 'class="pictofixedwidth"').' ';
+	print '<strong>'.$langs->trans("Rejected").':</strong> '.$stats['rejected'].' ('.$rejected_percent.'%)';
+	print '</div>';
+	print '</div>';
+	
+	// Progress bar
+	print '<div style="width: 100%; height: 30px; background-color: #f0f0f0; border-radius: 4px; overflow: hidden; display: flex; border: 1px solid #ddd;">';
+	
+	// Approved segment
+	if ($approved_percent > 0) {
+		print '<div style="width: '.$approved_percent.'%; background: linear-gradient(to bottom, #5cb85c 0%, #449d44 100%); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 12px; transition: all 0.3s;" title="'.$langs->trans("Approved").': '.$stats['approved'].' ('.$approved_percent.'%)">';
+		if ($approved_percent >= 15) {
+			print $approved_percent.'%';
+		}
+		print '</div>';
+	}
+	
+	// Rejected segment
+	if ($rejected_percent > 0) {
+		print '<div style="width: '.$rejected_percent.'%; background: linear-gradient(to bottom, #d9534f 0%, #c9302c 100%); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 12px; transition: all 0.3s;" title="'.$langs->trans("Rejected").': '.$stats['rejected'].' ('.$rejected_percent.'%)">';
+		if ($rejected_percent >= 15) {
+			print $rejected_percent.'%';
+		}
+		print '</div>';
+	}
+	
+	print '</div>'; // end progress bar
+	print '</div>'; // end container
+	
+	print '</td>';
 	print '</tr>';
 	
 	print '</table>';

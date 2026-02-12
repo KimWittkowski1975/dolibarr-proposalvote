@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [1.0.2] - 2026-02-12
+
+### ✨ UI Improvements:
+- **Bar Chart Visualization** - Replaced simple vote statistics list with visual horizontal bar chart
+  - Shows percentage distribution of approved vs. rejected votes
+  - Color-coded: Green for approved, red for rejected
+  - Displays percentages directly on bar segments (if >= 15%)
+  - Interactive tooltips showing exact values
+  - Responsive design with smooth gradient backgrounds
+- **Enhanced Statistics Display** - Legend shows icons, counts, and percentages for both vote types
+- **Better User Experience** - Visual representation makes vote results immediately clear
+
+---
+
 ## [1.0.1] - 2026-02-12
 
 ### 🐛 Bug Fixes:

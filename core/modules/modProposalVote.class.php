@@ -61,8 +61,7 @@ class modProposalVote extends DolibarrModules
 			."Proposal authors can see all votes, while other users only see their own vote.";
 
 		// Module version
-		$this->version = '1.0.1';
-
+	$this->version = '1.0.2';
 		// Module editor
 		$this->editor_name = 'Kim Wittkowski IT';
 		$this->editor_url = 'https://wittkowski-it.de';
