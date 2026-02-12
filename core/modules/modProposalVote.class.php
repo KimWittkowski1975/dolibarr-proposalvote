@@ -72,7 +72,7 @@ class modProposalVote extends DolibarrModules
 
 		// Dependencies
 		$this->hidden = false;
-		$this->depends = array('modPropal'); // Requires Proposal module
+		$this->depends = array('Propale'); // Requires Proposal module
 		$this->requiredby = array();
 		$this->conflictwith = array();
 
