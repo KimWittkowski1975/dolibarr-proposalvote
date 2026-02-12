@@ -52,6 +52,9 @@ class modProposalVote extends DolibarrModules
 		// Module name
 		$this->name = preg_replace('/^mod/i', '', get_class($this));
 
+		// Module constant name
+		$this->const_name = 'MAIN_MODULE_'.strtoupper($this->name);
+
 		// Module description (shown in modules list)
 		$this->description = "Voting functionality for proposals - Users can approve or reject proposals";
 		$this->descriptionlong = "ProposalVote allows users with appropriate permissions to vote on proposals (approve/reject). "
