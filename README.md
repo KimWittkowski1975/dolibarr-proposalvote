@@ -1,6 +1,6 @@
 # ProposalVote Module for Dolibarr
 
-**Version:** 1.0.0  
+**Version:** 1.0.2  
 **Author:** Kim Wittkowski <kim@wittkowski-it.de>  
 **License:** GPL v3+  
 **Dolibarr Version:** 21.0+  
